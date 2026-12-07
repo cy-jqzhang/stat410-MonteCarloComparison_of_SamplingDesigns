@@ -1,0 +1,17 @@
+"n","Design","Coverage_95","Coverage_Theory_95"
+200,"SRSWOR",0.9426,0.9485
+200,"Stratified Income Proportional",0.9161,0.9506
+200,"Stratified Income Neyman",0.9467,0.9486
+200,"Stratified Neighborhood Proportional",0.9395,0.952
+200,"Stratified Neighborhood Neyman",0.9452,0.9518
+200,"Systematic Random Ordered",NA,0.9521
+200,"Systematic Income Ordered",NA,0.938
+200,"Systematic Neighborhood Ordered",NA,0.9564
+500,"SRSWOR",0.9469,0.9509
+500,"Stratified Income Proportional",0.929,0.9479
+500,"Stratified Income Neyman",0.9481,0.9501
+500,"Stratified Neighborhood Proportional",0.9469,0.9513
+500,"Stratified Neighborhood Neyman",0.9441,0.9501
+500,"Systematic Random Ordered",NA,0.9465
+500,"Systematic Income Ordered",NA,0.9484
+500,"Systematic Neighborhood Ordered",NA,0.9547
